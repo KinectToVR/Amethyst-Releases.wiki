@@ -1,0 +1,182 @@
+## Welcome to the Amethyst-Releases wiki!
+
+This page will help you understand how to localize (translate text resource files for):
+- Amethyst's Crash Handler ------- the easiest one
+- Amethyst's Devices/Plugins ----- the middle one
+- Amethyst (Desktop) ------------- the biggest one
+
+<br>
+
+<details>
+  <summary><b>How to localize/translate the Crash Handler</b></summary>
+
+## **Translate/Localize Amethyst's Recovery/Crash Handler:**
+
+**1:**
+Create a new node folder under "Crash Handler" for your language code,<br>
+there are 2 already created ("en-US" and "fr-FR")
+
+**2:**
+Copy "Resources.resw" from "en-US" to your newly created folder.
+
+**3:**
+Open the file as text (it's just an XML file) and translate each node into your chosen language.<br>
+You can do just one at a time.
+
+For example, this is the node for the key `Title.AlreadyRunning` in English:
+```xml
+<data name="Title.AlreadyRunning" xml:space="preserve">
+    <value>Amethyst Already Running!</value>
+</data>
+```
+and this is the same key in French:
+```xml
+<data name="Title.AlreadyRunning" xml:space="preserve">
+    <value>Amethyst est déjà lancé!</value>
+</data>
+```
+
+When editing multiline keys, remember that you can't use a simple `\n`<br>
+to create a "virtual" new line. A new line in the `<value>` is a new line in the UI.<br>
+The same goes for spaces and tabs, so please don't format the file too much.
+
+To have a grasp on how an English→{Your language} file would look like,<br>
+please see the already-translated "fr-FR" resources file. Have fun!
+
+</details>
+
+<details>
+  <summary><b>How to localize/translate the Devices/Plugins</b></summary>
+
+## **Translate/Localize Amethyst's Plugins:**
+
+**1:**
+Open the `LocalizedStatuses.h` file under your selected device plugin.<br>
+(It's a text file with a header extension for the language Amethyst is written in: C++)
+
+**2:**
+For each map in the file, create a new node (`{ "", "" }`)<br>
+This is the map for `status_ok`, before adding a second language:
+```cpp
+inline std::map<std::wstring, std::wstring> status_ok_map
+{
+	{
+		L"en-US",
+		L"Success!\nS_OK\nEverything's good!"
+	}
+};
+```
+And this is it after adding the new language:
+```cpp
+inline std::map<std::wstring, std::wstring> status_ok_map
+{
+	{
+		L"en-US",
+		L"Success!\nS_OK\nEverything's good!"
+	}, // Add a comma here, between the nodes
+	{
+		L"lc-LC",
+		L"Shucshesh!\nS_OK\nEvewytshin's gud!"
+	}
+};
+```
+As you see, it's pretty much the same as JSON.<br>
+Anyway, <ins>please be careful with `\n`'s!</ins> The status is parsed using them,<br>
+so if you break even one, it's gonna break the whole end status.<br>
+I know it's kinda infuriating, I know... But for real, please watch out for these.
+
+Add a new node for each of the status maps,<br> 
+with the first key being your language code (like "fr-FR") and the second key<br>
+being the localized status. Also, please remember to put `L`'s before the first `"`'s.
+
+</details>
+
+<details>
+  <summary><b>How to localize/translate Amethyst</b></summary>
+
+## **Translate/Localize Amethyst**
+
+### **Frontend**
+
+**1:**
+Create a new node folder under "Amethyst/Interface" for your language code.
+
+**2:**
+Copy all the `.resw` files from "en-US" to your newly created folder.
+
+**3:**
+Open each file as text (it's just an XML file) and translate each node into your chosen language.<br>
+You can do just one at a t
+[Amethyst Translator Pack.zip](https://github.com/KinectToVR/Amethyst-Releases/files/8834832/Amethyst.Translator.Pack.zip)
+ime.
+
+For example, this is the node for the key `Captions.Filters.Position` in English:
+```xml
+<data name="Captions.Filters.Position" xml:space="preserve">
+    <value>Position Tracking Filter:</value>
+</data>
+```
+and this is the same key in Cat:
+```xml
+<data name="Captions.Filters.Position" xml:space="preserve">
+    <value>Pshishion Twackwing Fiwteww:</value>
+</data>
+```
+
+When editing multiline keys, remember that you can't use a simple `\n`<br>
+to create a "virtual" new line. A new line in the `<value>` is a new line in the UI.<br>
+The same goes for spaces and tabs, so please don't format the file too much.
+
+To have a grasp on how an English→{Your language} file would look like,<br>
+please see the already-translated "fr-FR" resources file. Have fun!
+<br><br>
+
+### **Backend**
+
+**1:**
+Open the `LocalizedServerStatuses.h` file under "Backend".<br>
+(It's a text file with a header extension for the language Amethyst is written in: C++)
+
+**2:**
+For each map in the file, create a new node (`{ "", "" }`)<br>
+This is the map for `status_ok`, before adding a second language:
+```cpp
+inline std::map<std::wstring, std::wstring> status_ok_map
+{
+	{
+		L"en-US",
+		L"Success! (Code 1)\nI_OK\nEverything's good!"
+	}
+};
+```
+And this is it after adding the new language:
+```cpp
+inline std::map<std::wstring, std::wstring> status_ok_map
+{
+	{
+		L"en-US",
+		L"Success! (Code 1)\nI_OK\nEverything's good!"
+	}, // Add a comma here, between the nodes
+	{
+		L"lc-LC",
+		L"Wohoo! (Code 1)\nI_OK\nAll gud!"
+	}
+};
+```
+As you see, it's pretty much the same as JSON.<br>
+Anyway, <ins>please be careful with `\n`'s!</ins> The status is parsed using them,<br>
+so if you break even one, it's gonna break the whole end status.<br>
+I know it's kinda infuriating, I know... But for real, please watch out for these.
+
+Add a new node for each of the status maps,<br> 
+with the first key being your language code (like "fr-FR") and the second key<br>
+being the localized status. Also, please remember to put `L`'s before the first `"`'s.
+
+</details>
+
+<br>
+
+That said, you're gonna find the exact same instructions in the zip provided below.<br>
+That is, of course along with the files needed for translating (✿◡‿◡)
+
+[You can download the zipped resource files here](https://github.com/KinectToVR/Amethyst-Releases/files/8834834/Amethyst.Translator.Pack.zip)
