@@ -177,6 +177,6 @@ being the localized status. Also, please remember to put `L`'s before the first 
 <br>
 
 That said, you're gonna find the exact same instructions in the zip provided below.<br>
-That is, of course along with the files needed for translating (✿◡‿◡)
+That is, of course along with the needed string resource files, *yay*
 
 [You can download the zipped resource files here](https://github.com/KinectToVR/Amethyst-Releases/files/8834834/Amethyst.Translator.Pack.zip)
