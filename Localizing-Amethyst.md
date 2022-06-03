@@ -206,7 +206,7 @@ unless an agreement is made between parties for partial licenses.
 
 <details><summary><b>How do I submit work?</b></summary>
 Because the repository is still private, submit it on Discord I guess? <br>
-All of this would be easier if the repo was public.
+You can also open an issue or a discussion (if available) in this repo.
 </details>
 
 <details><summary><b>What about future features and additions?</b></summary>
