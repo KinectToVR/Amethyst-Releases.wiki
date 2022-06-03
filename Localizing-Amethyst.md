@@ -173,6 +173,47 @@ with the first key being your language code (like "fr-FR") and the second key<br
 being the localized status. Also, please remember to put `L`'s before the first `"`'s.
 
 </details>
+<br>
+
+### Localization FAQ
+
+<details><summary><b>Is using machine translation okay?</b></summary>
+To the limit that you can be 100% confident what you wrote is proper, <br>
+you are allowed to use services like DeepL or Google Translate to HELP you. <br>
+Not to write the whole thing. <br>
+</details>
+
+<details><summary><b>I want to see how it will look in the app!</b></summary>
+The font used in WinUI 3 is Segoe UI Variable, <br>
+usually the SemiBold variant of the fixed weight version should match. <br>
+<br>
+If you ask me, I'll make you mock-ups of how a string would look inside the UI. <br>
+Or you can do it yourself using design software like Figma or Lunacy. <br>
+<br>
+I know having live builds to see how text will end up would be better, <br>
+but the main repo is staying private until release, building the app locally isn't hard, <br>
+but asking that of every person interested in localizing seems a bit much. <br>
+For now, we'll go with "try to make the text about the same length."
+</details>
+
+<details><summary><b>What about a CLA? How is that gonna work?</b></summary>
+I would like to hear everyone's voices on this. <br>
+You will obviously be credited in the app's info page for your localization work <br>
+(You can request to stay anonymous). <br>
+Everything you publish to Amethyst will be licensed under GPLv3 <br>
+unless an agreement is made between parties for partial licenses.
+</details>
+
+<details><summary><b>How do I submit work?</b></summary>
+Because the repository is still private, submit it on Discord I guess? <br>
+All of this would be easier if the repo was public.
+</details>
+
+<details><summary><b>What about future features and additions?</b></summary>
+You're welcome to update your translations in the future, <br>
+it would be super appreciated actually! <br>
+Either to fix errors, or support new features.
+</details>
 
 <br>
 
