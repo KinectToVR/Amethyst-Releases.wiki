@@ -187,11 +187,12 @@ Not to write the whole thing. <br>
 The font used in WinUI 3 is Segoe UI Variable, <br>
 usually the SemiBold variant of the fixed weight version should match. <br>
 <br>
-If you ask me, I'll make you mock-ups of how a string would look inside the UI. <br>
+If you ask Ella (Aurora), She'll make you mock-ups of how a string would look inside the UI. <br>
 Or you can do it yourself using design software like Figma or Lunacy. <br>
 <br>
-I know having live builds to see how text will end up would be better, <br>
-but the main repo is staying private until release, building the app locally isn't hard, <br>
+Having live builds to see how text will end up would be better, <br>
+but the main repo is staying private until release (mainly because every PR would<br>
+be "fixed typos" and have 13 merge conflicts.) Building the app locally isn't hard, <br>
 but asking that of every person interested in localizing seems a bit much. <br>
 For now, we'll go with "try to make the text about the same length."
 </details>
@@ -205,8 +206,8 @@ unless an agreement is made between parties for partial licenses.
 </details>
 
 <details><summary><b>How do I submit work?</b></summary>
-Because the repository is still private, submit it on Discord I guess? <br>
-You can also open an issue or a discussion (if available) in this repo.
+Because the repository is private until beta/preview ends, either submit it via Discord,<br>
+or open an issue or discussion (if available) in this repo.
 </details>
 
 <details><summary><b>What about future features and additions?</b></summary>
