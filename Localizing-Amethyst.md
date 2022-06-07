@@ -106,9 +106,7 @@ Copy all the `.resw` files from "en-US" to your newly created folder.
 
 **3:**
 Open each file as text (it's just an XML file) and translate each node into your chosen language.<br>
-You can do just one at a t
-[Amethyst Translator Pack.zip](https://github.com/KinectToVR/Amethyst-Releases/files/8834832/Amethyst.Translator.Pack.zip)
-ime.
+You can do just one at a time.
 
 For example, this is the node for the key `Captions.Filters.Position` in English:
 ```xml
