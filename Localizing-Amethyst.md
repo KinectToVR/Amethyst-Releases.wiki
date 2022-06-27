@@ -210,7 +210,7 @@ or open an issue or discussion (if available) in this repo.
 
 <details><summary><b>What about future features and additions?</b></summary>
 You're welcome to update your translations in the future, <br>
-it would be super appreciated actually! <br>
+it would be super appreciated, actually! <br>
 Either to fix errors, or support new features.
 </details>
 
@@ -219,4 +219,4 @@ Either to fix errors, or support new features.
 That said, you're gonna find the exact same instructions in the zip provided below.<br>
 That is, of course along with the needed string resource files, *yay*
 
-[You can download the zipped resource files here](https://github.com/KinectToVR/Amethyst-Releases/files/8990881/Amethyst.Translator.Pack.zip)
+[You can download the zipped resource files here](https://github.com/KinectToVR/Amethyst-Releases/files/8990884/Amethyst.Translator.Pack.zip)
