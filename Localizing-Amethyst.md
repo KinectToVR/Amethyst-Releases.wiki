@@ -219,4 +219,4 @@ Either to fix errors, or support new features.
 That said, you're gonna find the exact same instructions in the zip provided below.<br>
 That is, of course along with the needed string resource files, *yay*
 
-[You can download the zipped resource files here (Updated 6/30/2022)](https://github.com/KinectToVR/Amethyst-Releases/files/9019569/Amethyst.Translator.Pack.zip)
+[You can download the zipped resource files here (Updated 7/3/2022)](https://github.com/KinectToVR/Amethyst-Releases/files/9033639/Amethyst.Translator.Pack.zip)
