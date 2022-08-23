@@ -1,3 +1,6 @@
+# WARNING!
+## We're moving all the localization resources to JSON.<br>Not to redo your job, (which we are thankful for ❤️)<br>please wait a bit until we're done moving them.
+
 ## Welcome to the Amethyst-Releases wiki!
 
 This page will help you understand how to localize (translate text resource files for):
